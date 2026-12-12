@@ -1,0 +1,6 @@
+Plaintext
+admin
+msfadmin
+user
+guest
+service
